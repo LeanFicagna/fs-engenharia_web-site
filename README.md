@@ -23,6 +23,7 @@ credito-rural-oeste-do-para.html
 credito-rural.html    endereço antigo: só leva para credito-rural-oeste-do-para.html
 404.html              página de erro (o GitHub Pages usa automaticamente)
 robots.txt, sitemap.xml
+llms.txt              resumo da empresa para assistentes de IA: atualizar junto quando mudar serviço ou contato
 CNAME                 domínio personalizado
 css/
   reset.css, base.css, variables.css
